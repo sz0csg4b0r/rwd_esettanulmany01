@@ -1,0 +1,21 @@
+body{
+    background-color: white;
+    font-family: serif;
+    margin: 1.5cm;
+
+}
+
+header, main, footer{
+    width: 100%;
+    background-color: white;
+    border: none;
+
+}
+
+section{
+    background-color: white;
+}
+
+footer{
+    display: none;
+}

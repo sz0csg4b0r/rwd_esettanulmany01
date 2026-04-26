@@ -1,0 +1,32 @@
+section{
+width: 100%;    
+float: none;
+margin: 20px 0;
+border-bottom: 2px solid gray;
+}
+
+
+section:last-child{
+    border-bottom: none;
+}
+
+
+body{
+    font-family: sans-serif;
+}
+
+
+main, header, footer{
+    background-color: rgb(241,241,241);
+    width: 95%;
+    border: 05 vw solid darkgray;
+    text-align: center;
+    margin: 10px auto;
+    overflow: hidden;
+}
+
+
+
+section img{
+    width: 100%;
+}
